@@ -1,0 +1,6 @@
+{
+  "name": "奥特曼光之学习工作台",
+  "app_slug": "ultraman-study-workbench",
+  "version_description": "修复TypeScript构建错误并配置GitHub Pages部署",
+  "preview_type": "pc"
+}

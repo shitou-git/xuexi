@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>光之战士 - 设计系统</title>
+<style>
+  :root {
+    --bg-primary: #e0edf8;
+    --bg-card: #f5f9fd;
+    --color-primary: #2b6cb0;
+    --color-accent: #cce0f5;
+    --sidebar-bg: #1a3a5c;
+    --sidebar-fg: #e8f0f8;
+    --text: #1a2d42;
+    --text-muted: #6b8299;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; background: var(--bg-primary); color: var(--text); padding: 2rem; }
+  .section { margin-bottom: 2rem; }
+  h2 { font-size: 1.4rem; margin-bottom: 1rem; color: var(--color-primary); }
+  .palette { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .swatch { width: 100px; height: 100px; border-radius: 16px; display: flex; align-items: flex-end; justify-content: center; padding: 0.5rem; color: white; font-size: 0.75rem; font-weight: 600; text-align: center; }
+  .swatch.light { color: var(--text); }
+</style>
+</head>
+<body>
+  <h1>光之战士学习工作台 - 设计系统</h1>
+  
+  <div class="section">
+    <h2>色彩方案</h2>
+    <div class="palette">
+      <div class="swatch light" style="background:#e0edf8">背景淡蓝<br>#e0edf8</div>
+      <div class="swatch light" style="background:#f5f9fd">卡片白<br>#f5f9fd</div>
+      <div class="swatch" style="background:#2b6cb0">主色蓝<br>#2b6cb0</div>
+      <div class="swatch" style="background:#1a3a5c">侧边栏深蓝<br>#1a3a5c</div>
+      <div class="swatch" style="background:#f0ad4e">积分金色<br>#f0ad4e</div>
+      <div class="swatch" style="background:#48bb78">完成绿色<br>#48bb78</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>字体系统</h2>
+    <p style="font-size:2rem; font-weight:700">大标题 2rem Bold</p>
+    <p style="font-size:1.25rem; font-weight:700">页面标题 1.25rem Bold</p>
+    <p style="font-size:1.05rem">正文 1.05rem Regular</p>
+    <p style="font-size:0.9rem; color:var(--text-muted)">辅助文字 0.9rem</p>
+  </div>
+
+  <div class="section">
+    <h2>组件样式</h2>
+    <button style="background:var(--color-primary); color:white; border:none; padding:12px 24px; border-radius:12px; font-size:1rem; font-weight:700">主按钮</button>
+    <button style="background:var(--color-accent); color:var(--text); border:none; padding:10px 20px; border-radius:12px; font-size:0.9rem; margin-left:1rem">次要按钮</button>
+    <div style="background:var(--bg-card); border-radius:16px; padding:1.5rem; margin-top:1rem; box-shadow:0 2px 8px rgba(0,0,0,0.08)">卡片容器</div>
+  </div>
+
+  <div class="section">
+    <h2>主题图标</h2>
+    <p style="font-size:2rem">⚔️ 🔆 ⚡ 🏅 💪 🌅 📖 🏆 🔊 🌙 ✏️ 📝 ➕ ✖️ 📋 🌍 🎮 🤸 🏃 🛒</p>
+    <p>奥特曼光之战士主题，使用 emoji 图标呈现迪迦、赛罗、光芒、怪兽、光之勋章、书本等元素</p>
+  </div>
+
+  <div class="section">
+    <h2>移动端适配</h2>
+    <ul>
+      <li>桌面端：左侧固定 256px 深蓝导航栏 + 右侧内容区</li>
+      <li>手机端：顶部固定菜单栏 + 下拉菜单 + 全宽内容区</li>
+      <li>响应式网格：单列/双列自适应</li>
+      <li>大字体适合儿童阅读</li>
+    </ul>
+  </div>
+</body>
+</html>
