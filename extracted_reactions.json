@@ -1,0 +1,592 @@
+[
+  {
+    "id": "H-Na-O-Si",
+    "type": "化合",
+    "reactants": [
+      "Si"
+    ],
+    "product": "H2",
+    "productName": "",
+    "equation": "2NaOH+Si+H₂O＝Na₂SiO₃+2H₂↑",
+    "condition": "",
+    "description": "NaOH+Si反应生成H2。"
+  },
+  {
+    "id": "Al-H-Na-O",
+    "type": "置换",
+    "reactants": [
+      "Al"
+    ],
+    "product": "NaAlO2",
+    "productName": "偏铝酸钠",
+    "equation": "2NaOH+2Al+2H₂O＝2NaAlO₂+3H₂↑",
+    "condition": "",
+    "description": "NaOH+Al反应生成NaAlO2。"
+  },
+  {
+    "id": "C-H-Na-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "NaHCO3",
+    "productName": "碳酸氢钠",
+    "equation": "NaOH+CO₂(过量)＝NaHCO₃",
+    "condition": "",
+    "description": "NaOH+CO2反应生成NaHCO3。"
+  },
+  {
+    "id": "Cl-H-Na-O",
+    "type": "复分解",
+    "reactants": [
+      "Cl2"
+    ],
+    "product": "NaCl",
+    "productName": "氯化钠",
+    "equation": "2NaOH+Cl₂＝NaCl+NaClO+H₂O",
+    "condition": "",
+    "description": "NaOH+Cl2反应生成NaCl。"
+  },
+  {
+    "id": "H-Na-O-S",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "NaHS",
+    "productName": "硫氢化钠",
+    "equation": "NaOH+H₂S(足量)＝NaHS+H₂O",
+    "condition": "",
+    "description": "NaOH反应生成NaHS。"
+  },
+  {
+    "id": "Al-Cl-H-Na-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "Al3",
+    "productName": "",
+    "equation": "3NaOH+AlCl₃＝Al(OH)3↓+3NaCl",
+    "condition": "",
+    "description": "NaOH+AlCl3反应生成Al3。"
+  },
+  {
+    "id": "H-N-O",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "NO",
+    "productName": "一氧化氮",
+    "equation": "3Na₂SO₃+2HNO₃(稀)＝3Na₂SO₄+2NO↑+H₂O",
+    "condition": "稀",
+    "description": "HNO3反应生成NO。"
+  },
+  {
+    "id": "H-Na-O-P",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "NaPO3",
+    "productName": "偏磷酸钠",
+    "equation": "2NaOH+P₂O₅＝2NaPO₃+H₂O",
+    "condition": "",
+    "description": "NaOH反应生成NaPO3。"
+  },
+  {
+    "id": "Al-C-Na-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "Al3",
+    "productName": "",
+    "equation": "2NaAlO₂+CO₂+3H₂O＝2Al(OH)3↓+Na₂CO₃",
+    "condition": "",
+    "description": "NaAlO2+CO2反应生成Al3。"
+  },
+  {
+    "id": "Al-Cl-Na-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "Al3",
+    "productName": "",
+    "equation": "3NaAlO₂+AlCl₃+6H₂O＝4Al(OH)3↓",
+    "condition": "",
+    "description": "NaAlO2+AlCl3反应生成Al3。"
+  },
+  {
+    "id": "C-H-K-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "KHCO3",
+    "productName": "碳酸氢钾",
+    "equation": "KOH+CO₂＝KHCO₃",
+    "condition": "",
+    "description": "KOH+CO2反应生成KHCO3。"
+  },
+  {
+    "id": "Ag-K-N-O",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "KNO3",
+    "productName": "硝酸钾",
+    "equation": "K₂CO₃+2AgNO₃＝Ag₂CO₃↓+2KNO₃",
+    "condition": "",
+    "description": "AgNO3反应生成KNO3。"
+  },
+  {
+    "id": "Cl-H-K-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "KCl",
+    "productName": "氯化钾",
+    "equation": "KClO₃+6HCl＝KCl+3Cl₂↑+3H₂O",
+    "condition": "",
+    "description": "KClO3+HCl反应生成KCl。"
+  },
+  {
+    "id": "Cl-K-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "Cl2",
+    "productName": "",
+    "equation": "KClO₃+5KCl+3H₂SO₄＝3Cl₂↑+3K₂SO₄+3H₂O",
+    "condition": "",
+    "description": "KClO3+KCl反应生成Cl2。"
+  },
+  {
+    "id": "Cl-N-Na-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "NaCl",
+    "productName": "氯化钠",
+    "equation": "NaNO₂+NH₄Cl＝NaCl+N₂↑+2H₂O",
+    "condition": "",
+    "description": "NaNO2反应生成NaCl。"
+  },
+  {
+    "id": "N-Na-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "N2",
+    "productName": "",
+    "equation": "NaNO₂+NH₄Cl＝NaCl+N₂↑+2H₂O",
+    "condition": "",
+    "description": "NaNO2反应生成N2。"
+  },
+  {
+    "id": "Ag-I-K-N-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "AgI",
+    "productName": "碘化银",
+    "equation": "KI+AgNO₃＝AgI↓+KNO₃",
+    "condition": "",
+    "description": "KI+AgNO3反应生成AgI。"
+  },
+  {
+    "id": "Al-H-K-Na-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "Al3",
+    "productName": "",
+    "equation": "2KAl(SO₄)2+6NaOH＝K₂SO₄+3Na₂SO₄+2Al(OH)3↓",
+    "condition": "",
+    "description": "KAl2+NaOH反应生成Al3。"
+  },
+  {
+    "id": "H-N-Na-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "NaNO3",
+    "productName": "硝酸钠",
+    "equation": "3Na₂S+8HNO₃(稀)＝6NaNO₃+2NO+3S↓+4H₂O",
+    "condition": "稀",
+    "description": "HNO3反应生成NaNO3。"
+  },
+  {
+    "id": "C-Cl-Fe-K-N-S",
+    "type": "复分解",
+    "reactants": [],
+    "product": "Fe3",
+    "productName": "",
+    "equation": "3KSCN+FeCl₃＝Fe(SCN)3+3KCl",
+    "condition": "",
+    "description": "KSCN+FeCl3反应生成Fe3。"
+  },
+  {
+    "id": "C-H-Li-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "LiHCO3",
+    "productName": "",
+    "equation": "LiOH+CO₂＝LiHCO₃",
+    "condition": "",
+    "description": "LiOH+CO2反应生成LiHCO3。"
+  },
+  {
+    "id": "Al-H-N-O",
+    "type": "复分解",
+    "reactants": [
+      "Al"
+    ],
+    "product": "Al3",
+    "productName": "",
+    "equation": "Al+4HNO₃(稀)＝Al(NO₃)3+NO↑+2H₂O（Al、Fe 在冷、浓",
+    "condition": "稀",
+    "description": "Al+HNO3反应生成Al3。"
+  },
+  {
+    "id": "C-Cl-H-Mg-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "MgCl2",
+    "productName": "氯化镁",
+    "equation": "MgCO₃+2HCl＝2MgCl₂+CO₂↑+H₂O",
+    "condition": "",
+    "description": "MgCO3+HCl反应生成MgCl2。"
+  },
+  {
+    "id": "Ba-Mg-O-S",
+    "type": "复分解",
+    "reactants": [],
+    "product": "Mg2",
+    "productName": "",
+    "equation": "MgSO₄+Ba(OH)2＝Mg(OH)2↓+BaSO₄↓",
+    "condition": "",
+    "description": "MgSO4+Ba2反应生成Mg2。"
+  },
+  {
+    "id": "H-Mg-Na-O-S",
+    "type": "化合",
+    "reactants": [],
+    "product": "Mg2",
+    "productName": "",
+    "equation": "MgSO₄+2NaOH＝Mg(OH)2↓+Na₂SO₄↓",
+    "condition": "",
+    "description": "MgSO4+NaOH反应生成Mg2。"
+  },
+  {
+    "id": "Fe-H-N-O",
+    "type": "复分解",
+    "reactants": [
+      "Fe"
+    ],
+    "product": "Fe3",
+    "productName": "",
+    "equation": "Fe+6HNO₃＝Fe(NO₃)3+3NO₂↑+3H₂O",
+    "condition": "",
+    "description": "Fe+HNO3反应生成Fe3。"
+  },
+  {
+    "id": "Cl-Fe-H-Na-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "NaCl",
+    "productName": "氯化钠",
+    "equation": "2Fe(OH)3+3NaClO+4NaOH＝2Na₂FeO₄+3NaCl+5H₂O",
+    "condition": "",
+    "description": "Fe3+NaClO+NaOH反应生成NaCl。"
+  },
+  {
+    "id": "C-H-N-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "CO2",
+    "productName": "二氧化碳",
+    "equation": "Fe₃C+22HNO₃＝3Fe(NO₃)3+CO₂+13NO₂+11H₂O",
+    "condition": "",
+    "description": "HNO3反应生成CO2。"
+  },
+  {
+    "id": "K-Mn-N-O-S",
+    "type": "复分解",
+    "reactants": [],
+    "product": "MnSO4",
+    "productName": "硫酸锰",
+    "equation": "2KMnO₄+5KNO₃+3H₂SO₄＝2MnSO₄+K₂SO₄+5KNO₃+",
+    "condition": "",
+    "description": "KMnO4+KNO3反应生成MnSO4。"
+  },
+  {
+    "id": "K-Mn-N-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "KNO3",
+    "productName": "硝酸钾",
+    "equation": "2KMnO₄+5KNO₃+3H₂SO₄＝2MnSO₄+K₂SO₄+5KNO₃+",
+    "condition": "",
+    "description": "KMnO4+KNO3反应生成KNO3。"
+  },
+  {
+    "id": "Cl-H-K-Mn-O",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "KCl",
+    "productName": "氯化钾",
+    "equation": "2KMnO₄+16HCl＝2KCl+2MnCl₂+5Cl₂↑+8H₂O",
+    "condition": "",
+    "description": "KMnO4+HCl反应生成KCl。"
+  },
+  {
+    "id": "Ba-C-Cl-H-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "BaCl2",
+    "productName": "氯化钡",
+    "equation": "BaCO₃+2HCl＝BaCl₂+CO₂↑+H₂O",
+    "condition": "",
+    "description": "BaCO3+HCl反应生成BaCl2。"
+  },
+  {
+    "id": "Ba-C-H-N-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "Ba2",
+    "productName": "",
+    "equation": "BaCO₃+2HNO₃＝Ba(NO₃)2+CO₂↑+H₂O",
+    "condition": "",
+    "description": "BaCO3+HNO3反应生成Ba2。"
+  },
+  {
+    "id": "Cl-Cu-H-Na-O",
+    "type": "复分解",
+    "reactants": [],
+    "product": "Cu2",
+    "productName": "",
+    "equation": "CuCl₂+2NaOH＝Cu(OH)2↓+2NaCl",
+    "condition": "",
+    "description": "CuCl2+NaOH反应生成Cu2。"
+  },
+  {
+    "id": "Cu-O-S",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "CuS",
+    "productName": "硫化铜",
+    "equation": "CuSO₄+H₂S＝CuS↓+H₂SO₄",
+    "condition": "",
+    "description": "CuSO4反应生成CuS。"
+  },
+  {
+    "id": "Cu-H-Na-O-S",
+    "type": "化合",
+    "reactants": [],
+    "product": "Cu2",
+    "productName": "",
+    "equation": "CuSO₄+2NaOH＝Cu(OH)2↓+Na₂SO₄",
+    "condition": "",
+    "description": "CuSO4+NaOH反应生成Cu2。"
+  },
+  {
+    "id": "Ba-Cu-O-S",
+    "type": "复分解",
+    "reactants": [],
+    "product": "Cu2",
+    "productName": "",
+    "equation": "CuSO₄+Ba(OH)2＝Cu(OH)2↓+BaSO₄↓",
+    "condition": "",
+    "description": "CuSO4+Ba2反应生成Cu2。"
+  },
+  {
+    "id": "H-Na-O-Zn",
+    "type": "化合",
+    "reactants": [
+      "Zn"
+    ],
+    "product": "H2",
+    "productName": "",
+    "equation": "Zn+2NaOH＝Na₂ZnO₂+H₂↑",
+    "condition": "",
+    "description": "Zn+NaOH反应生成H2。"
+  },
+  {
+    "id": "C-Ca-H-N-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "Ca2",
+    "productName": "",
+    "equation": "CaCO₃+2HNO₃ ＝ Ca(NO₃)2+H₂O+CO₂ ↑ （ 用 HNO₃ 和 浓",
+    "condition": "",
+    "description": "CaCO3+HNO3反应生成Ca2。"
+  },
+  {
+    "id": "Be-H-Na-O",
+    "type": "化合",
+    "reactants": [
+      "Be"
+    ],
+    "product": "H2",
+    "productName": "",
+    "equation": "Be+2NaOH＝Na₂BO₂+H₂↑",
+    "condition": "",
+    "description": "Be+NaOH反应生成H2。"
+  },
+  {
+    "id": "Be-Cl-H-Na-O",
+    "type": "化合",
+    "reactants": [],
+    "product": "Be2",
+    "productName": "",
+    "equation": "BeCl₂+2NaOH＝Be(OH)2↓+2H₂O",
+    "condition": "",
+    "description": "BeCl2+NaOH反应生成Be2。"
+  },
+  {
+    "id": "H-Hg-N-O",
+    "type": "复分解",
+    "reactants": [
+      "Hg"
+    ],
+    "product": "Hg2",
+    "productName": "",
+    "equation": "3Hg+8HNO₃(稀)＝3Hg(NO₃)2+2NO₂↑+4H₂O",
+    "condition": "稀",
+    "description": "Hg+HNO3反应生成Hg2。"
+  },
+  {
+    "id": "Cl-H-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "HCl",
+    "productName": "氯化氢",
+    "equation": "HClO=HCl+O₂↑",
+    "condition": "",
+    "description": "HClO反应生成HCl。"
+  },
+  {
+    "id": "Br-H-Na-O",
+    "type": "复分解",
+    "reactants": [
+      "Br2"
+    ],
+    "product": "NaBr",
+    "productName": "溴化钠",
+    "equation": "Br₂+NaOH＝NaBr+NaBrO+H₂O",
+    "condition": "",
+    "description": "Br2+NaOH反应生成NaBr。"
+  },
+  {
+    "id": "H-I-Na-O",
+    "type": "复分解",
+    "reactants": [
+      "I2"
+    ],
+    "product": "NaI",
+    "productName": "碘化钠",
+    "equation": "I₂+2NaOH＝NaI+NaIO+H₂O",
+    "condition": "",
+    "description": "I2+NaOH反应生成NaI。"
+  },
+  {
+    "id": "Ag-H-N-O",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "AgNO3",
+    "productName": "硝酸银",
+    "equation": "3HNO₃+Ag₃PO₄＝H₃PO₄+3AgNO₃",
+    "condition": "",
+    "description": "HNO3反应生成AgNO3。"
+  },
+  {
+    "id": "Cu-H-N-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "Cu2",
+    "productName": "",
+    "equation": "3Cu₂S+22HNO₃＝6Cu(NO₃)2+10NO↑+3H₂SO₄+8H₂O",
+    "condition": "",
+    "description": "HNO3反应生成Cu2。"
+  },
+  {
+    "id": "H-N-O-P",
+    "type": "化合",
+    "reactants": [],
+    "product": "NO2",
+    "productName": "二氧化氮",
+    "equation": "P₄+20HNO₃(浓)＝4H₃PO₄+20NO₂+4H₂O",
+    "condition": "浓",
+    "description": "P4+HNO3反应生成NO2。"
+  },
+  {
+    "id": "H-N-O-S",
+    "type": "分解",
+    "reactants": [],
+    "product": "SO2",
+    "productName": "二氧化硫",
+    "equation": "3S+4HNO₃(稀)＝3SO₂↑+4NO↑+2H₂O",
+    "condition": "稀",
+    "description": "HNO3反应生成SO2。"
+  },
+  {
+    "id": "K-Mn-O-S",
+    "type": "氧化还原",
+    "reactants": [],
+    "product": "MnSO4",
+    "productName": "硫酸锰",
+    "equation": "5H₂S+2KMnO₄+3H₂SO₄＝2MnSO₄+K₂SO₄+5S+8H₂O",
+    "condition": "",
+    "description": "KMnO4反应生成MnSO4。"
+  },
+  {
+    "id": "C-H-O-R",
+    "type": "化合",
+    "reactants": [],
+    "product": "RCOOR’",
+    "productName": "",
+    "equation": "R—COOH+HO—R’→RCOOR’+H₂O",
+    "condition": "",
+    "description": "R—COOH+HO—R’反应生成RCOOR’。"
+  },
+  {
+    "id": "Ba-C-Ca-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "Ca2",
+    "productName": "",
+    "equation": "BaCO₃+2H+＝Ca₂++CO₂↑+H₂O",
+    "condition": "",
+    "description": "BaCO3反应生成Ca2。"
+  },
+  {
+    "id": "Ba-C-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "CO2",
+    "productName": "二氧化碳",
+    "equation": "BaCO₃+2H+＝Ca₂++CO₂↑+H₂O",
+    "condition": "",
+    "description": "BaCO3反应生成CO2。"
+  },
+  {
+    "id": "C-Ca-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "Ca2",
+    "productName": "",
+    "equation": "CaCO₃+2H+＝Ca₂++CO₂↑+H₂O",
+    "condition": "",
+    "description": "CaCO3反应生成Ca2。"
+  },
+  {
+    "id": "H-O-S",
+    "type": "化合",
+    "reactants": [],
+    "product": "SO32",
+    "productName": "",
+    "equation": "HSO₃ +OH ＝ SO₃2 +H₂O",
+    "condition": "",
+    "description": "HSO3+OH反应生成SO32。"
+  },
+  {
+    "id": "C-Mg-O",
+    "type": "分解",
+    "reactants": [],
+    "product": "Mg2",
+    "productName": "",
+    "equation": "MgCO₃+2H+＝Mg₂++CO₂↑+H₂O",
+    "condition": "",
+    "description": "MgCO3反应生成Mg2。"
+  },
+  {
+    "id": "Ba-H-O-S",
+    "type": "化合",
+    "reactants": [],
+    "product": "BaSO4",
+    "productName": "硫酸钡",
+    "equation": "HSO₃ +OHSO 24 +Ba₂+＝BaSO₄↓",
+    "condition": "",
+    "description": "HSO3+Ba2反应生成BaSO4。"
+  }
+]

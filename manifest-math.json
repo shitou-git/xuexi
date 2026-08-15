@@ -1,0 +1,27 @@
+{
+  "name": "快乐学习",
+  "short_name": "快乐学习",
+  "description": "数学游戏集合，锻炼逻辑思维和计算能力",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf5ff",
+  "theme_color": "#8b5cf6",
+  "icons": [
+    {
+      "src": "xue-64.webp",
+      "sizes": "64x64",
+      "type": "image/webp"
+    },
+    {
+      "src": "xue-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "xue-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
